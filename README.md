@@ -23,4 +23,13 @@ This project analyzes Global Superstore sales data using Microsoft Excel / WPS O
 ## Key Findings
 - Western Europe recorded the highest regional sales.
 - Central Asia recorded the lowest regional sales.
-- The dashboard provides a quick
+- The dashboard provides a quick overview of overall and category-level sales performance.
+
+## Note
+The dataset does not contain a Department column. Therefore, Sub-Category was used for more detailed analysis.
+
+## Project Files
+- `Sales_Performance_Dashboard.xlsx` – Contains the original dataset and completed dashboard.
+
+## Author
+Divyasri Yenuganti
